@@ -9,7 +9,7 @@ I'm a web developer from Germany, specializing in Svelte and Ruby on Rails.
 
 ### Open source tools
 
-Here are a bunch of open source tools that I'm using in my project. They might be useful for others, so I'm open sourcing them here. Have fun!
+These tools might be useful for others, so I'm open sourcing them here. Have fun!
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
   A drop-in replacement for Inertia's Svelte adapter, adding the `<Frame>` component. It makes it easy to create modals, sidebars, etc with Inertia.
