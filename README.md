@@ -5,11 +5,11 @@
 
 # Hi there
 
-I'm a web developer from Germany, specializing in Svelte and Ruby on Rails.
+I'm an open-sourcerer from Germany, currently based in Vietnam, working on passion projects and [drum and bass shenanigans](https://ftb.asia/artists/stefan).
 
 ### Open source tools
 
-These tools might be useful for others, so I'm open sourcing them here. Have fun!
+Here are some tools I've made to help me with my projects. They might be useful to others, so I'm open-sourcing them here.
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
   A drop-in replacement for Inertia's Svelte adapter, adding the `<Frame>` component. It makes it easy to create modals, sidebars, etc with Inertia.
@@ -17,6 +17,9 @@ These tools might be useful for others, so I'm open sourcing them here. Have fun
 - 🔥 **[DexieCable](https://github.com/buhrmi/dexiecable)**<br>
   Real-time data syncing library for Ruby on Rails and Dexie.
 
+### Demo project
+
+You can see these tools in action in [Keo](https://keo.me), a crypto-native content monetization engine. Currently in development.
 
 
 <!--
