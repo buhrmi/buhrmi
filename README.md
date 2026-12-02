@@ -17,9 +17,11 @@ Here are some tools I've made to help me with my projects. They might be useful 
 - 🔥 **[DexieCable](https://github.com/buhrmi/dexiecable)**<br>
   Real-time data syncing library for Ruby on Rails and Dexie.
 
-### Demo project
+### Current projects
 
-You can see these tools in action in [Keo](https://keo.me), a crypto-native content monetization engine. Currently in development.
+You can see the above tools in action in some of my current projects:
+
+- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization engine. Currently in development.
 
 
 <!--
