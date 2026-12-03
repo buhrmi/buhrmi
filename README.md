@@ -19,8 +19,6 @@ Here are some tools I've made to help me with my projects. They might be useful 
 
 ### Current projects
 
-You can see the above tools in action in some of my current projects:
-
 - 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization engine. Currently in development.
 
 
