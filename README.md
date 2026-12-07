@@ -19,7 +19,7 @@ Here are some tools I've made to help me with my projects. They might be useful 
 
 ### Current projects
 
-- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization engine. Currently in development.
+- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization platform. Currently in development.
 
 
 <!--
