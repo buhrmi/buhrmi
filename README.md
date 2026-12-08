@@ -5,11 +5,9 @@
 
 # Hi there
 
-I'm an open-sourcerer from Germany, currently based in Vietnam, working on passion projects and [drum and bass shenanigans](https://ftb.asia/artists/stefan).
+I'm a developer from Germany, currently based in Vietnam, working on passion projects and [drum and bass shenanigans](https://ftb.asia/artists/stefan).
 
 ### Open source tools
-
-Here are some tools I've made to help me with my projects. They might be useful to others, so I'm open-sourcing them here.
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
   A drop-in replacement for Inertia's Svelte adapter, adding the `<Frame>` component. It makes it easy to create modals, sidebars, etc with Inertia.
