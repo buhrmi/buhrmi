@@ -5,7 +5,11 @@
 
 # Hi there
 
-I'm a developer from Germany, currently based in Vietnam, working on passion projects and [drum and bass shenanigans](https://ftb.asia/artists/stefan).
+I'm a developer from Germany, working on passion projects and open-source tools.
+
+### Current projects
+
+- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization platform. Currently in development.
 
 ### Open source tools
 
@@ -15,9 +19,6 @@ I'm a developer from Germany, currently based in Vietnam, working on passion pro
 - 🔥 **[DexieCable](https://github.com/buhrmi/dexiecable)**<br>
   Real-time data syncing library for Ruby on Rails and Dexie.
 
-### Current projects
-
-- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization platform. Currently in development.
 
 
 <!--
