@@ -7,17 +7,13 @@
 
 I'm a developer from Germany, working on passion projects and open-source tools.
 
-### Current projects
-
-- 🚀 **[Keo](https://keo.me)**<br>A crypto-native content monetization platform. Currently in development.
-
 ### Open source tools
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
   A drop-in replacement for Inertia's Svelte adapter, adding the `<Frame>` component. It makes it easy to create modals, sidebars, etc with Inertia.
   
 - 🔥 **[DexieCable](https://github.com/buhrmi/dexiecable)**<br>
-  Real-time data syncing library for Ruby on Rails and Dexie.
+  Real-time data pushing library for Ruby on Rails and Dexie.
 
 
 
