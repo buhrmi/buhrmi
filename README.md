@@ -7,6 +7,11 @@
 
 I'm a developer from Germany, working on passion projects and open-source tools.
 
+### Current projects
+
+- 💩 **[Shitcoin Swap](https://github.com/buhrmi/shitcoinswap)**
+  The ultimate open-source asset trading platform
+
 ### Open source tools
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
