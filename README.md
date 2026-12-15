@@ -20,7 +20,7 @@ I'm a developer from Germany, working on passion projects and open-source tools.
 - 🔥 **[DexieCable](https://github.com/buhrmi/dexiecable)**<br>
   Real-time data pushing library for Ruby on Rails and Dexie.
 
-I've also recently started contributing to the [Itsi](https://itsi.fyi) webserver.
+I've also recently started contributing to the [Itsi](https://itsi.fyi) webserver. If you're excited for async Ruby, you should check it out.
 
 
 
