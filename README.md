@@ -2,13 +2,11 @@
 
 
 > This is your sign to stop what you're doing, go to Vietnam, and grab a coconut.
-<!--
+
 # Hi there
 
-I'm buhrmi. I used to be a game developer, but these days I'm focusing on portfolio and investment management services in the crypto and startup space.
+I'm a web developer from Germany, working on [passion projects](https://www.shitcoinswap.com) and open source tooling. 
 
-My platform [Shitcoin Swap](https://www.shitcoinswap.com) offers investment opportunities that you cannot find anywhere else, check it out. 
--->
 ### Open source tools
 
 - ⭐️ **[Inertia X](https://github.com/buhrmi/inertiax)**<br>
