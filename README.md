@@ -5,9 +5,7 @@
 
 # Hi there
 
-I'm a software developer from Germany, working on passion projects and open-source tools.
-
-These days I'm offering my services as portfolio and investment manager in the crypto and startup space. Reach out at [shenanigans@buhrmi.de](mailto:shenanigans@buhrmi.de) to get started. 
+I'm buhrmi. I used to be a browser-based game developer, but these days I'm focusing on portfolio and investment management services in the crypto and startup space. Feel free to reach out at [shenanigans@buhrmi.de](mailto:shenanigans@buhrmi.de) if you're interested in starting a portfolio. 
 
 ### Open source tools
 
