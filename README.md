@@ -5,7 +5,9 @@
 
 # Hi there
 
-I'm buhrmi. I used to be a browser-based game developer, but these days I'm focusing on portfolio and investment management services in the crypto and startup space. Feel free to reach out at [shenanigans@buhrmi.de](mailto:shenanigans@buhrmi.de) if you're interested in starting a portfolio. 
+I'm buhrmi. I used to be a game developer, but these days I'm focusing on portfolio and investment management services in the crypto and startup space.
+
+My platform [Shitcoin Swap](https://www.shitcoinswap.com) offers investment opportunities that you cannot find anywhere else, check it out. 
 
 ### Open source tools
 
